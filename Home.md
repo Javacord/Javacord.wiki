@@ -26,4 +26,5 @@ The latest JavaDocs can be found [here](http://ci.ketrwu.de/job/Javacord/javadoc
 
 ## Getting started
 
-[Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
+* [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
+* [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
