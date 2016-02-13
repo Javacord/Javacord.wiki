@@ -28,3 +28,4 @@ The latest JavaDocs can be found [here](http://ci.ketrwu.de/job/Javacord/javadoc
 
 * [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
 * [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
+* [Using Futures and Callbacks](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
