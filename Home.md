@@ -1,0 +1,29 @@
+Welcome to the Javacord wiki!
+
+Javacord is a multithreaded but simple to use [discord](https://discordapp.com/) java api.
+You can use it to login with a discord account and to do (nearly) everything you can do with your client, too.
+
+## Download
+If you use maven you only have to add
+```xml
+<repository>
+  <id>javacord-repo</id>
+  <url>http://repo.bastian-oppermann.de</url>
+</repository>
+...
+<dependency>
+  <groupId>de.btobastian.javacord</groupId>
+  <artifactId>javacord</artifactId>
+  <version>%VERSION%</version>
+</dependency>
+```
+to your pom.xml and replace `%VERSION%` with the version you want to use. Take a look at the [README.md](https://github.com/BtoBastian/Javacord/blob/master/README.md) file to see the latest version.
+
+If you don't use maven you can download the latest jar-file [here](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/).
+
+## JavaDocs
+The latest JavaDocs can be found [here](http://ci.ketrwu.de/job/Javacord/javadoc/).
+
+## Getting started
+
+comming soon
