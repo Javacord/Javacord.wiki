@@ -1,6 +1,6 @@
 Listeners are interfaces which need to be registered. For example you need a listener to listen to message creations. A list with all listeners can be found in the [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/de/btobastian/javacord/listener/Listener.html).
 There are two ways implementing listeners:
-### Anonymous classes
+## Anonymous classes
 ```java
 api.registerListener(new MessageCreateListener() {
   @Override
@@ -10,7 +10,7 @@ api.registerListener(new MessageCreateListener() {
 });
 ```
 [Anonymous classes](https://docs.oracle.com/javase/tutorial/java/javaOO/anonymousclasses.html) are good for small things but for larger code blocks it's better to create a class for them.
-### Create new classes
+## Create new classes
 ```java
 public class MyMessageListener implements MessageCreateListener {
 
