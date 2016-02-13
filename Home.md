@@ -26,4 +26,4 @@ The latest JavaDocs can be found [here](http://ci.ketrwu.de/job/Javacord/javadoc
 
 ## Getting started
 
-comming soon
+[Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
