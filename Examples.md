@@ -55,9 +55,9 @@ import java.util.concurrent.ExecutionException;
 /*
  * A simple bot to demonstrate server and invite creations
  */
-public class MyServerCreator {
+public class MyServerCreatorBot {
 
-    public MyServerCreator(String email, String password) {
+    public MyServerCreatorBot(String email, String password) {
         DiscordAPI api = Javacord.getApi(email, password);
         // connect
         api.connect(new FutureCallback<DiscordAPI>() {
