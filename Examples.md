@@ -39,7 +39,7 @@ public class MyPingPongBot {
 
 }
 ```
-## Creating a new server and get an invite
+## Creating a new server, create and edit a channel in this server and get an invite
 ```java
 package <package>;
 
@@ -52,12 +52,9 @@ import de.btobastian.javacord.listener.message.MessageCreateListener;
 import java.awt.image.BufferedImage;
 import java.util.concurrent.ExecutionException;
 
-/*
- * A simple bot to demonstrate server and invite creations
- */
-public class MyServerCreatorBot {
+public class MyServerCreator {
 
-    public MyServerCreatorBot(String email, String password) {
+    public MyServerCreator(String email, String password) {
         DiscordAPI api = Javacord.getApi(email, password);
         // connect
         api.connect(new FutureCallback<DiscordAPI>() {
@@ -69,25 +66,20 @@ public class MyServerCreatorBot {
                     public void onMessageCreate(DiscordAPI api, Message message) {
                         // check the content of the message
                         if (message.getContent().equalsIgnoreCase("+createServer")) {
-                            Server server;
+                            String inviteCode;
                             try {
                                 // gets the avatar of the message author
                                 BufferedImage icon = message.getAuthor().getAvatar().get();
                                 // creates a new server with the author's avatar as icon
-                                server = api.createServer(message.getAuthor().getName() + "'s server", icon).get();
-                            } catch (InterruptedException | ExecutionException e) {
-                                message.reply("Server creation failed: " + e.getMessage());
-                                e.printStackTrace();
-                                return;
-                            }
-                            // gets a channel of the server (new servers only have one channel)
-                            Channel channel = server.getChannels().iterator().next();
-                            String inviteCode;
-                            try {
+                                Server server = api.createServer(message.getAuthor().getName() + "'s server", icon).get();
+                                // creates a new channel
+                                Channel channel = server.createChannel(message.getAuthor().getName() + "s_channel").get();
+                                // edit channel
+                                channel.updateTopic("The master's channel!");
                                 // creates an invite code
                                 inviteCode = channel.getInviteBuilder().setMaxUses(1).setMaxAge(60 * 10).create().get();
                             } catch (InterruptedException | ExecutionException e) {
-                                message.reply("Server created but invite creation failed: " + e.getMessage());
+                                message.reply("Server creation failed: " + e.getMessage());
                                 e.printStackTrace();
                                 return;
                             }
