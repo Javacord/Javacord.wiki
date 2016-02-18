@@ -6,3 +6,8 @@
 ## Setup (for beginners)
 * [Eclipse](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(Eclipse-and-Maven))
 * IntelliJ (comming soon!)
+
+## Useful links
+* [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/)
+* [Examples](https://github.com/BtoBastian/Javacord/wiki/Examples)
+* [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/)
