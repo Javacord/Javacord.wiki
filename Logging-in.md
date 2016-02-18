@@ -38,3 +38,6 @@ api.connect(new FutureCallback<DiscordAPI>() {
 ```
 The non-blocking version is the recommended one. It won't block the thread but informs you when the bot is connected.
 >**Note:** It's possible to register listeners without being connected, but it's recommended to do all these things after connecting
+
+## Next Part
+[**Registering listeners**](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
