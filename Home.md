@@ -19,13 +19,22 @@ If you use maven you only have to add
 ```
 to your pom.xml and replace `%VERSION%` with the version you want to use. Take a look at the [README.md](https://github.com/BtoBastian/Javacord/blob/master/README.md) file to see the latest version.
 
-If you don't use maven you can download the latest jar-file [here](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/).
+If you don't use maven you can download the latest jar-file here: [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/).
 
 ## JavaDocs
-The latest JavaDocs can be found [here](http://ci.ketrwu.de/job/Javacord/javadoc/).
+The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/).
+
+## Setup
+If you never used maven before you should take a look at the setup tutorial:
+* [Eclipse Setup](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(Eclipse-and-Maven))
+* IntelliJ Setup (comming soon!)
 
 ## Getting started
 
 * [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
 * [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
 * [Using Futures and Callbacks](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
+
+## Examples
+
+A list with examples can be found here: [Examples](https://github.com/BtoBastian/Javacord/wiki/Examples)
