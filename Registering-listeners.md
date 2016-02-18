@@ -49,3 +49,5 @@ public class MyMessageListener implements MessageCreateListener, MessageEditList
 MyMessageListener myListener = new MyMessageListener();
 api.registerListener(myListener);
 ```
+## Next Part
+[**Using Futures and Callbacks**](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
