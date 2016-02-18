@@ -30,7 +30,7 @@ api.createServer("My awesome server", new FutureCallback<Server>() {
 });
 ```
 [Callbacks](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/util/concurrent/FutureCallback.html) are interfaces like listeners and the usage is simmilar, too. The advantage of callbacks is that they inform you when the request is ready. They won't block the main thread.
->**Note:** Sometimes you don't care about the result, e.g. if you want to send a message. In this case you can ignore the returned fututre.
+>**Note:** Sometimes you don't care about the result, e.g. if you want to send a message. In this case you can ignore the returned Future.
 
 ## Next Part
 There's no next part atm, but take a look at the [**Examples**](https://github.com/BtoBastian/Javacord/wiki/Examples).
