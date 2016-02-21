@@ -1,6 +1,6 @@
 **1.** Start IntelliJ
 
-**2.** Create a new project (__File__ -> __New_ -> __Project_).
+**2.** Create a new project (__File__ -> __New__ -> __Project__).
 >![](http://screenshots.bastian-oppermann.de/21.02.2016-12-04-59.png)
 
 **3.** Select __Maven__ and click __Next__.
