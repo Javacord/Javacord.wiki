@@ -41,7 +41,7 @@ If you never used maven before you should take a look at the setup tutorial:
 
 ## Getting started
 
-* [Logging in (real account)](https://github.com/BtoBastian/Javacord/wiki/Logging-in-to-a-%22real%22-account)
+* [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
 * [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
 * [Using Futures and Callbacks](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
 
