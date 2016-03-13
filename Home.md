@@ -15,9 +15,19 @@ If you use maven you only have to add
   <groupId>de.btobastian.javacord</groupId>
   <artifactId>javacord</artifactId>
   <version>%VERSION%</version>
+  <classifier>shaded</classifier>
+</dependency>
+<!-- Any SLF4J comaptible logging framework. -->
+<dependency>
+  <groupId>ch.qos.logback</groupId>
+  <artifactId>logback-classic</artifactId>
+  <version>1.0.13</version>
 </dependency>
 ```
-to your pom.xml and replace `%VERSION%` with the version you want to use. Take a look at the [README.md](https://github.com/BtoBastian/Javacord/blob/master/README.md) file to see the latest version.
+to your pom.xml and replace `%VERSION%` with the version you want to use. Take a look at the [README.md](https://github.com/BtoBastian/Javacord/blob/master/README.md) file to see the latest version. The `shaded` classifier tells maven to use the shaded javacord. The shaded version contains all required dependencies to run javacord.
+
+> Note: You don't need to add a logging framework like logback. If you don't provide a logging framework javacord uses it's own implementation (which uses [java.util.logging.Logger](https://docs.oracle.com/javase/7/docs/api/java/util/logging/Logger.html)).
+
 
 If you don't use maven you can download the latest jar-file here: [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/).
 
