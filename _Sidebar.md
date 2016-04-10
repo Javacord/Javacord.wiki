@@ -11,3 +11,4 @@
 * [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/)
 * [Examples](https://github.com/BtoBastian/Javacord/wiki/Examples)
 * [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/)
+* [Sdcf4j](https://github.com/BtoBastian/sdcf4j)
