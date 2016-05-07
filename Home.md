@@ -29,10 +29,10 @@ to your pom.xml and replace `%VERSION%` with the version you want to use. Take a
 > Note: You don't need to add a logging framework like logback. If you don't provide a logging framework javacord uses it's own implementation (which uses [java.util.logging.Logger](https://docs.oracle.com/javase/7/docs/api/java/util/logging/Logger.html)).
 
 
-If you don't use maven you can download the latest jar-file here: [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/).
+If you don't use maven you can download the latest jar-file here: [Jenkins](http://ci.ketrwu.de/job/Javacord/branch/master/lastSuccessfulBuild/).
 
 ## JavaDocs
-The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/).
+The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/Javacord/branch/master/javadoc/).
 
 ## Setup
 If you never used maven before you should take a look at the setup tutorial:
