@@ -8,7 +8,7 @@
 * [IntelliJ](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(IntelliJ-and-Maven))
 
 ## Useful links
-* [Jenkins](http://ci.ketrwu.de/job/Javacord/lastSuccessfulBuild/)
+* [Jenkins](http://ci.ketrwu.de/job/Javacord/branch/master/lastSuccessfulBuild/)
 * [Examples](https://github.com/BtoBastian/Javacord/wiki/Examples)
-* [JavaDocs](http://ci.ketrwu.de/job/Javacord/javadoc/)
+* [JavaDocs](http://ci.ketrwu.de/job/Javacord/branch/master/javadoc/)
 * [Sdcf4j](https://github.com/BtoBastian/sdcf4j)
