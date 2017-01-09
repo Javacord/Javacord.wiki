@@ -1,4 +1,4 @@
-## Geting an instance for a "real" account.
+## Geting an instance for a "real" account
 There are serveral ways to log into your account.
 First of all you need a `DiscordApi` instance.
 ```java
@@ -8,11 +8,13 @@ api.setToken("yourToken", false); // false means it's no bot
 ```
 >**Note:** Discord blocks to many connections within a short time. You can prevent this if you store the token you received after connecting using `String token = api.getToken()` and set it before connecting using `api.setToken(token);`. The lib will request a new token if the provided token is invalid (or expired). If you provide a valid token you don't even need email and password.
 
-## Getting an instance for a bot account
+## Getting an instance for a bot account (recommended!)
 Bot accounts are very similar to normal accounts but they only have a token and no email or password. This means the only way connecting to a bot account is using the token:
 ```java
 DiscordAPI api = Javacord.getApi("yourToken", true); // true means it's a bot
 ```
+
+>**Tip:** This short guide explains how to create a bot account: [Create bot and add it to a server](https://github.com/BtoBastian/Javacord/wiki/Create-bot-and-add-it-to-a-server)
 
 ## Connecting
 Now you have to connect to your account. There are two ways of connecting:
