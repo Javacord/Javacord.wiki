@@ -41,6 +41,7 @@ If you never used maven before you should take a look at the setup tutorial:
 
 ## Getting started
 
+* [Create a bot and add it to a server](https://github.com/BtoBastian/Javacord/wiki/Create-bot-and-add-it-to-a-server)
 * [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
 * [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
 * [Using Futures and Callbacks](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
