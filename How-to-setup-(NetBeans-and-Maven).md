@@ -2,6 +2,7 @@
 
 **2.** Create a new project (**File** -> **New Project**)
 > ![](http://i.imgur.com/xb3i0kt.png)
+
 **3.** Select the Maven Folder -> Java Application and click next.
 
 >  ![](http://i.imgur.com/S4Pr4x4.png)
