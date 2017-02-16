@@ -38,6 +38,7 @@ The latest JavaDocs can be found here: [JavaDocs](http://ci.ketrwu.de/job/Javaco
 If you never used maven before you should take a look at the setup tutorial:
 * [Eclipse Setup](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(Eclipse-and-Maven))
 * [IntelliJ Setup](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(IntelliJ-and-Maven))
+* [NetBeans Setup](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(NetBeans-and-Maven))
 
 ## Getting started
 
