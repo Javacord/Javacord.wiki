@@ -1,16 +1,33 @@
-## Topics
-1. [Create bot and add it to a server](https://github.com/BtoBastian/Javacord/wiki/Create-bot-and-add-it-to-a-server)
-2. [Logging in](https://github.com/BtoBastian/Javacord/wiki/Logging-in)
-3. [Registering listeners](https://github.com/BtoBastian/Javacord/wiki/Registering-listeners)
-4. [Using Futures and Callbacks](https://github.com/BtoBastian/Javacord/wiki/Using-Futures-and-Callbacks)
-
 ## Setup (for beginners)
-* [Eclipse](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(Eclipse-and-Maven))
-* [IntelliJ](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(IntelliJ-and-Maven))
-* [NetBeans](https://github.com/BtoBastian/Javacord/wiki/How-to-setup-(NetBeans-and-Maven))
+* [IntelliJ + Maven](How-to-setup-(IntelliJ-and-Maven))
+* [Eclipse + Maven](How-to-setup-(Eclipse-and-Maven))
 
-## Useful links
-* [Jenkins](http://ci.ketrwu.de/job/Javacord/branch/master/lastSuccessfulBuild/)
-* [Examples](https://github.com/BtoBastian/Javacord/wiki/Examples)
-* [JavaDocs](http://ci.ketrwu.de/job/Javacord/branch/master/javadoc/)
+## Basic Tutorials
+* [Creating a Bot Account](Creating-a-Bot-Account)
+* [Lambda Introduction](Lambda-Introduction)
+* [Working With Optionals](Working-with-Optionals)
+* [Working With Futures](Working-with-Futures)
+
+## Advanced Tutorials
+* [Performance Tweaks](Performance-Tweaks)
+* [Thread Safety](Thread-Safety)
+
+## Miscellaneous
+* [Embed FAQ](Embed-FAQ)
+* [Ratelimit FAQ](Ratelimit-FAQ)
+* [Sharding](Sharding)
+* [Entity Cache](Entity-Cache)
+* [The MessageBuilder](The-MessageBuilder)
+* [Create Channels, Invites, etc.](Create-Channels,-Invites,-etc.)
+* [Listener Introduction](Listener-Introduction)
+* [Emojis and Reactions](Emojis-and-Reactions)
+* [Logger Configuration](Logger-Configuration)
+* [Client Account Bots](Client-Account-Bots)
+* [Glossary](Glossary)
+
+## Useful Links
+* [Example Bot](https://github.com/BtoBastian/JavacordExampleBot)
+* [JavaDocs](https://ci.javacord.org/javadoc/)
 * [Sdcf4j](https://github.com/BtoBastian/sdcf4j)
+* [Discord Server](https://discord.gg/0qJ2jjyneLEgG7y3)
+* [Contribution Guidelines](https://github.com/BtoBastian/Javacord3-Docs/blob/master/.github/CONTRIBUTING.md)
