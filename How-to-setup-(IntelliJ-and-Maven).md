@@ -55,7 +55,6 @@
 
 </project>
 ```
-> Replace `VERSION` with the latest version, e.g. `3.0.0`. You can find it in the [README](https://github.com/BtoBastian/Javacord/blob/master/README.md)
 
 **12.** Create a new package
 >![](https://i.imgur.com/EtgpIok.png)
