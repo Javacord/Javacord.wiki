@@ -27,7 +27,7 @@
 
 ## Useful Links
 * [Example Bot](https://github.com/BtoBastian/JavacordExampleBot)
-* [JavaDocs](https://ci.javacord.org/javadoc/)
+* [JavaDocs](https://docs.javacord.org/)
 * [Sdcf4j](https://github.com/BtoBastian/sdcf4j)
 * [Discord Server](https://discord.gg/0qJ2jjyneLEgG7y3)
 * [Contribution Guidelines](https://github.com/BtoBastian/Javacord3-Docs/blob/master/.github/CONTRIBUTING.md)
