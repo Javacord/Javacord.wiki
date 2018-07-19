@@ -36,33 +36,34 @@
 **12.** Now you have to add Javacord as a dependency by editing the pom.xml file. Your file should now look like this:
 
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <groupId>com.github.yourname</groupId>
-  <artifactId>myfirstbot</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
-  <name>MyFirstBot</name>
-  <description>My first bot</description>
-  
-  <repositories>
-    <repository>
-      <id>jitpack.io</id>
-      <url>https://jitpack.io</url>
-    </repository>
-  </repositories>
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
 
-  <dependencies>
-    <dependency>
-      <groupId>de.btobastian</groupId>
-        <artifactId>Javacord</artifactId>
-         <!-- The latest version can be found in the README -->
-        <version>VERSION</version>
-    </dependency>
-  </dependencies>
-  
+    <groupId>your.package.name</groupId>
+    <artifactId>myfirstbot</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <repositories>
+        <repository>
+            <id>Sonatype Snapshots</id>
+            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.javacord</groupId>
+            <artifactId>javacord</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <type>pom</type>
+        </dependency>
+    </dependencies>
+
 </project>
 ```
-> Replace `VERSION` with the latest version, e.g. `3.0.0`. You can find it in the [README](https://github.com/BtoBastian/Javacord/blob/master/README.md)
 
 **13.** Create a new package inside the `src/main/java` folder
 
@@ -82,8 +83,8 @@
 ```java
 package com.github.yourname.myfirstbot;
 
-import org.javacord.DiscordApi;
-import org.javacord.DiscordApiBuilder;
+import org.javacord.api.DiscordApi;
+import org.javacord.api.DiscordApiBuilder;
 
 public class Main {
 
