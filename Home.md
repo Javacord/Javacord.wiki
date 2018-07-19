@@ -16,7 +16,7 @@ Just click on the latest build and there go to the "Artifacts" tab to download t
 
 #### Gradle
 ```groovy
-repositories { maven { url "https://oss.sonatype.org/content/repositories/snapshots/" } }
+repositories { maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' } }
 dependencies { compile 'org.javacord:javacord:3.0.0-SNAPSHOT' }
 ```
 
