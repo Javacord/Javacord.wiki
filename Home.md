@@ -1,1 +1,1 @@
-The wiki is now hosted on our website: [**https://javacord.org/wiki/getting-started/welcome/**](https://javacord.org/wiki/getting-started/welcome/)
+The wiki is now hosted on our website: [**https://javacord.org/wiki/**](https://javacord.org/wiki/)
